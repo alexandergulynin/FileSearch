@@ -1,5 +1,6 @@
 mod app;
 mod models;
+mod scanner;
 mod ui;
 
 use app::state::AppState;
